@@ -1,8 +1,8 @@
-<div align="center">
+<div align="center"
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B9D,35:FFA751,70:FFD93D,100:6BCB77&height=260&section=header&text=Hey%20there!%20I'm%20Chandana%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20Lead%20%40%20TimePilot%20·%20Building%20Stoky.ai%20·%20Backend%2C%20Mobile%20and%20Everything%20In%20Between&descAlignY=55&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Software+Engineer+Lead+%40+TimePilot+Software+%F0%9F%9A%80;Building+Stoky.ai+%F0%9F%93%88+%F0%9F%A4%96;Backend+by+day%2C+Flutter+by+night+%F0%9F%8C%99;Probably+debugging+something+right+now+%F0%9F%90%9B" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Software+Engineer+Lead+%40+TimePilot+Software+%F0%9F%9A%80;Building+Stoky.ai+%F0%9F%93%88+%F0%9F%A4%96;Probably+debugging+something+right+now+%F0%9F%90%9B" />
 
 <br/>
 
